@@ -11,18 +11,14 @@ An AI-powered conversational sales agent built for "Northstar Homes," designed t
 ## How to Run the Bot
 
 1. **Clone the repository and navigate to the project directory:**
-   ```bash
+    ```bash
    git clone <your-repo-url>
-   cd huvo-realestate-bot
-
-```
+   cd huvo-realestate-bot ```
 
 2. **Create and activate a virtual environment:**
-```bash
-python -m venv venv
-source venv/bin/activate  # On Windows use: venv\Scripts\activate
-
-```
+    ```bash
+    python -m venv venv
+    source venv/bin/activate  # On Windows use: venv\Scripts\activate ```
 
 
 3. **Install dependencies:**
@@ -30,7 +26,6 @@ source venv/bin/activate  # On Windows use: venv\Scripts\activate
 pip install fastapi uvicorn python-dotenv pydantic groq
 
 ```
-
 
 4. **Environment Setup:**
 * Rename `.env.example` to `.env`.
