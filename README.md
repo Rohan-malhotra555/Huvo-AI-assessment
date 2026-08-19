@@ -12,7 +12,7 @@ An AI-powered conversational sales agent built for "Northstar Homes," designed t
 
 1. **Clone the repository and navigate to the project directory:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Rohan-malhotra555/Huvo-AI-assessment
    cd huvo-realestate-bot
 
 2. **Create and activate a virtual environment:**
